@@ -1,0 +1,59 @@
+PASS: 10 sets decode with Swift Codable
+PASS: 110 questions
+PASS: Every question ID is unique
+PASS: Set 1: question ordering
+PASS: Set 1: preparation and response times
+PASS: Set 1: answers and Korean guidance complete
+PASS: Set 1: full information tables
+PASS: Set 2: question ordering
+PASS: Set 2: preparation and response times
+PASS: Set 2: answers and Korean guidance complete
+PASS: Set 2: full information tables
+PASS: Set 3: question ordering
+PASS: Set 3: preparation and response times
+PASS: Set 3: answers and Korean guidance complete
+PASS: Set 3: full information tables
+PASS: Set 4: question ordering
+PASS: Set 4: preparation and response times
+PASS: Set 4: answers and Korean guidance complete
+PASS: Set 4: full information tables
+PASS: Set 5: question ordering
+PASS: Set 5: preparation and response times
+PASS: Set 5: answers and Korean guidance complete
+PASS: Set 5: full information tables
+PASS: Set 6: question ordering
+PASS: Set 6: preparation and response times
+PASS: Set 6: answers and Korean guidance complete
+PASS: Set 6: full information tables
+PASS: Set 7: question ordering
+PASS: Set 7: preparation and response times
+PASS: Set 7: answers and Korean guidance complete
+PASS: Set 7: full information tables
+PASS: Set 8: question ordering
+PASS: Set 8: preparation and response times
+PASS: Set 8: answers and Korean guidance complete
+PASS: Set 8: full information tables
+PASS: Set 9: question ordering
+PASS: Set 9: preparation and response times
+PASS: Set 9: answers and Korean guidance complete
+PASS: Set 9: full information tables
+PASS: Set 10: question ordering
+PASS: Set 10: preparation and response times
+PASS: Set 10: answers and Korean guidance complete
+PASS: Set 10: full information tables
+PASS: 20 distinct scene references
+PASS: Bookmark persists across reopening
+PASS: Note persists across reopening
+PASS: Daily target persists
+PASS: Recording metadata and self-rating persist
+PASS: Progress, daily count, and streak
+PASS: Interrupted answers do not count as completed
+PASS: Repeated answers do not double-count set completion
+PASS: Bookmark toggle removes saved question
+PASS: Deleting an attempt removes its audio file
+PASS: Deleting an attempt removes its record
+PASS: Unreadable saved data produces a visible notice
+PASS: Unreadable state is backed up
+PASS: Recovery copy preserves original bytes
+PASS: Fresh state can be reopened after recovery
+All data and persistence checks passed.
